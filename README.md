@@ -55,5 +55,5 @@ Tabela TACO — Tabela Brasileira de Composição de Alimentos
 NEPA/UNICAMP — 4ª edição revisada e ampliada
 
 ## Créditos
-Desenvolvido para o Projeto Caminhando com Saúde  
-Sob orientação da Profª Vanessa Barbosa Facina — CRN-5: 3897
+Desenvolvido por Ariesley Oliveira
+Discente da Unipar Camnpus Toledo-Pr
